@@ -1,0 +1,55 @@
+﻿split,image,car,person,review_note
+test_real,r011.jpg,6,3,Loại người đang đi xe đạp trên vỉa hè phải.
+test_real,r012.jpg,3,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r013.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r014.jpg,1,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r015.jpg,7,3,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r016.jpg,5,0,Bổ sung ô tô đang tới ở bên trái.
+test_real,r017.jpg,1,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r018.jpg,2,0,Loại người đang đi xe đạp.
+test_real,r019.jpg,9,0,Loại box nhận nhầm nắp ca-pô của xe gắn camera.
+test_real,r020.jpg,12,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r021.jpg,6,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r022.jpg,1,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r023.jpg,3,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r024.jpg,8,2,Sửa box người qua đường để bao gồm vùng đầu đã che danh tính.
+test_real,r025.jpg,1,1,Loại người đi xe đạp; sửa phần đầu người đi bộ qua đường.
+test_real,r026.jpg,3,5,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r027.jpg,5,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+test_real,r028.jpg,12,3,Loại người đi xe đạp và box trùng; thu box xe bị che về phần nhìn thấy.
+test_real,r029.jpg,1,0,Loại người đi xe đạp và các box nhầm chữ trên biển Google thành ô tô.
+test_real,r030.jpg,2,0,Loại box nhận nhầm nắp ca-pô.
+test_real,r031.jpg,3,0,Loại người đi xe đạp và biển hiệu bị nhận nhầm thành xe.
+test_real,r032.jpg,8,3,Tách box của hai ô tô đỗ liền nhau.
+test_real,r033.jpg,3,0,Loại người đang đi xe đạp.
+test_real,r034.jpg,1,0,Loại người đang đi xe đạp.
+real_train,r045.jpg,7,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r046.jpg,5,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r047.jpg,5,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r048.jpg,8,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r049.jpg,1,2,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r050.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r051.jpg,1,2,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r052.jpg,5,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r053.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r054.jpg,4,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r055.jpg,3,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r056.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r057.jpg,4,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r058.jpg,5,3,"Loại nắp ca-pô và box xe trùng; bổ sung hai người qua đường, sửa box người thiếu thân trên."
+real_train,r059.jpg,8,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r060.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r061.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r062.jpg,2,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r063.jpg,1,1,Loại xe đẩy dụng cụ bị nhận nhầm thành car; giữ người đứng bên trái.
+real_train,r064.jpg,7,0,Loại nắp ca-pô; thêm phần ô tô bị cắt ở biên phải.
+real_train,r065.jpg,1,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r066.jpg,4,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r067.jpg,5,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r068.jpg,9,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r069.jpg,12,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r071.jpg,1,1,Giữ người đi bộ cầm túi sau khi kiểm tra vùng phóng to.
+real_train,r073.jpg,5,0,Loại người ngồi trên xe đạp ở vỉa hè phải.
+real_train,r075.jpg,9,1,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.
+real_train,r077.jpg,6,0,Loại box trùng trên cùng ô tô tiền cảnh.
+real_train,r079.jpg,8,0,Đối chiếu ảnh với box; giữ các nhãn phù hợp và bỏ box nắp ca-pô nếu có.

@@ -1,0 +1,15 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_car": 1,
+    "min_person": 1,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giữ 100 ảnh synthetic nhưng chỉ chọn ban ngày để kiểm tra việc khớp điều kiện ánh sáng với bộ train thật."
+}

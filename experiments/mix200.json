@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Lọc ảnh có cả car và person rồi thêm 200 ảnh synthetic để kiểm tra lợi ích so với chỉ dùng ảnh thật."
+}

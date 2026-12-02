@@ -1,0 +1,13 @@
+Training environment
+Python: 3.12.10
+OS: Windows
+GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+CUDA wheel: cu128
+Seed: 0
+Lab training protocol: 2
+torch: 2.11.0+cu128
+torchvision: 0.26.0+cu128
+ultralytics: 8.4.214
+numpy: 2.5.5
+Pillow: 11.3.0
+opencv-python: 5.1.0.95
